@@ -1,0 +1,367 @@
+{% extends 'base_new.html' %} {% load static %} {% block title %}Contact |
+Gaurav Pawar{% endblock %} {% block content %}
+
+<section class="section contact-hero" id="contact" style="margin-top: 2rem">
+  <div class="container">
+    <h1 class="section-title" data-reveal>Get In Touch</h1>
+    <p class="section-subtitle" data-reveal>
+      Let's discuss your next project or collaboration
+    </p>
+
+    <div class="contact-wrapper" data-reveal>
+      <div class="contact-info-section">
+        <div class="contact-header">
+          <h2>Let's Connect</h2>
+          <p>
+            Ready to bring your ideas to life? I'm here to help you build
+            amazing digital experiences.
+          </p>
+        </div>
+
+        <div class="contact-cards">
+          <div class="contact-card" data-reveal>
+            <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-card-content">
+              <h3>Email</h3>
+              <p>Drop me a line anytime</p>
+              <a href="mailto:gauravpawar158@gmail.com" class="contact-link"
+                >gauravpawar158@gmail.com</a
+              >
+            </div>
+          </div>
+
+          <div class="contact-card" data-reveal>
+            <div class="contact-card-icon"><i class="fas fa-phone"></i></div>
+            <div class="contact-card-content">
+              <h3>Phone</h3>
+              <p>Call me for quick discussions</p>
+              <a href="tel:+916381689371" class="contact-link"
+                >+91 6381689371</a
+              >
+            </div>
+          </div>
+
+          <div class="contact-card" data-reveal>
+            <div class="contact-card-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="contact-card-content">
+              <h3>Location</h3>
+              <p>Based in</p>
+              <span class="contact-link">Dhule, Maharashtra</span>
+            </div>
+          </div>
+
+          <div class="contact-card" data-reveal>
+            <div class="contact-card-icon"><i class="fas fa-clock"></i></div>
+            <div class="contact-card-content">
+              <h3>Response Time</h3>
+              <p>I typically respond within</p>
+              <span class="contact-link">24 hours</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-section" data-reveal>
+          <h3>Follow Me</h3>
+          <div class="social-links">
+            <a
+              href="https://linkedin.com/in/gaurav-pawar"
+              class="social-link linkedin"
+              target="_blank"
+              aria-label="LinkedIn"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a
+              href="https://github.com/gaurav-pawar"
+              class="social-link github"
+              target="_blank"
+              aria-label="GitHub"
+              ><i class="fab fa-github"></i
+            ></a>
+            <a
+              href="mailto:gauravpawar158@gmail.com"
+              class="social-link email"
+              aria-label="Email"
+              ><i class="fas fa-envelope"></i
+            ></a>
+            <a
+              href="tel:+916381689371"
+              class="social-link phone"
+              aria-label="Phone"
+              ><i class="fas fa-phone"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-section">
+        <div class="form-container">
+          <div class="form-header">
+            <h2>Send Message</h2>
+            <p>Have a project in mind? Let's discuss it!</p>
+          </div>
+
+          {% if messages %}
+          <div class="messages">
+            {% for message in messages %}
+            <div class="alert alert-{{ message.tags }}">{{ message }}</div>
+            {% endfor %}
+          </div>
+          {% endif %}
+
+          <form method="post" class="contact-form" id="contactForm">
+            {% csrf_token %}
+            <div class="form-row">
+              <div class="form-group">
+                <input
+                  type="text"
+                  name="name"
+                  id="name"
+                  placeholder="Your Name"
+                  required
+                />
+                <label for="name">Name</label>
+              </div>
+              <div class="form-group">
+                <input
+                  type="email"
+                  name="email"
+                  id="email"
+                  placeholder="Your Email"
+                  required
+                />
+                <label for="email">Email</label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <input
+                type="text"
+                name="subject"
+                id="subject"
+                placeholder="Subject"
+                required
+              />
+              <label for="subject">Subject</label>
+            </div>
+
+            <div class="form-group">
+              <textarea
+                name="message"
+                id="message"
+                placeholder="Tell me about your project..."
+                rows="6"
+                required
+              ></textarea>
+              <label for="message">Message</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary submit-btn">
+              <i class="fas fa-paper-plane"></i>
+              <span>Send Message</span>
+              <div class="btn-loading">
+                <i class="fas fa-spinner fa-spin"></i>
+              </div>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Consolidated contact page CSS */
+  .contact-hero {
+    min-height: auto;
+    padding: 2rem 0 1.25rem 0;
+    background: linear-gradient(
+      135deg,
+      var(--bg-primary) 0%,
+      var(--bg-secondary) 100%
+    );
+    box-sizing: border-box;
+  }
+  .contact-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 1.25rem;
+    align-items: start;
+  }
+  .contact-info-section {
+    padding: 1rem 1rem;
+    display: flex;
+    flex-direction: column;
+  }
+  .contact-header h2 {
+    font-size: 1.9rem;
+    margin: 0 0 0.5rem 0;
+    background: linear-gradient(
+      135deg,
+      var(--accent-primary),
+      var(--accent-secondary)
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .contact-header p {
+    color: var(--text-secondary);
+    margin: 0 0 0.75rem 0;
+  }
+  .contact-cards {
+    display: grid;
+    gap: 0.9rem;
+    margin-bottom: 0.9rem;
+    flex-grow: 0;
+  }
+  .contact-card {
+    display: flex;
+    align-items: center;
+    padding: 0.9rem;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+  }
+  .contact-card-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(
+      135deg,
+      var(--accent-primary),
+      var(--accent-secondary)
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 0.9rem;
+  }
+  .contact-card-content h3 {
+    font-size: 0.98rem;
+    margin: 0 0 0.2rem 0;
+    color: var(--text-primary);
+  }
+  .contact-link {
+    color: var(--accent-primary);
+    text-decoration: none;
+  }
+  .social-section {
+    margin-top: auto;
+    padding-top: 0.5rem;
+  }
+  .social-links {
+    display: flex;
+    gap: 0.65rem;
+  }
+  .social-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 44px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    color: var(--text-primary);
+  }
+  .contact-form-section {
+    padding: 1rem 1rem;
+    display: flex;
+    flex-direction: column;
+  }
+  .form-container {
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 12px;
+    padding: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    display: flex;
+    flex-direction: column;
+  }
+  .form-header h2 {
+    font-size: 1.5rem;
+    margin: 0 0 0.25rem 0;
+  }
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.65rem;
+  }
+  .form-group {
+    position: relative;
+  }
+  .form-group input,
+  .form-group textarea {
+    width: 100%;
+    padding: 0.7rem;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 8px;
+    color: var(--text-primary);
+  }
+  .form-group label {
+    position: absolute;
+    top: 8px;
+    left: 10px;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    pointer-events: none;
+    background: transparent;
+    padding: 0 0.25rem;
+  }
+  .submit-btn {
+    margin-top: 0.45rem;
+    align-self: flex-start;
+  }
+  .messages {
+    margin-bottom: 0.75rem;
+  }
+
+  @media (max-width: 968px) {
+    .contact-wrapper {
+      grid-template-columns: 1fr;
+    }
+    .form-row {
+      grid-template-columns: 1fr;
+    }
+    .contact-hero {
+      padding: 1.25rem 0;
+    }
+  }
+
+  /* ensure footer visible and not overlapped */
+  body .footer {
+    position: relative !important;
+    z-index: 1000;
+  }
+
+  /* small helper to avoid excessive bottom whitespace */
+  .contact-hero::after {
+    content: "";
+    display: block;
+    height: 6px;
+  }
+</style>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const form = document.getElementById("contactForm");
+    if (!form) return;
+    form.addEventListener("submit", function () {
+      const btn = form.querySelector(".submit-btn");
+      if (btn) {
+        btn.classList.add("loading");
+        btn.disabled = true;
+      }
+    });
+  });
+</script>
+
+{% endblock %}

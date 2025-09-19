@@ -1,0 +1,124 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>
+      {% block title %}Gaurav Pawar | Full Stack Developer{% endblock %}
+    </title>
+    <meta
+      name="description"
+      content="Portfolio of Gaurav Pawar - Full Stack Developer & AI Enthusiast"
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{% static 'css/modern-portfolio.css' %}" />
+    {% block extra_head %}{% endblock %}
+  </head>
+  <body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+      <div class="bg-animation"></div>
+      <canvas id="particles-canvas"></canvas>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <a href="{% url 'main:home' %}">
+            <span class="logo-text">Gaurav</span>
+            <span class="logo-accent">Pawar</span>
+          </a>
+        </div>
+
+        <div class="nav-menu" id="nav-menu">
+          <a href="{% url 'main:home' %}" class="nav-link">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+          </a>
+          <a href="{% url 'main:about' %}" class="nav-link">
+            <i class="fas fa-graduation-cap"></i>
+            <span>Education & Experience</span>
+          </a>
+          <a href="{% url 'main:skills' %}" class="nav-link">
+            <i class="fas fa-code"></i>
+            <span>Skills</span>
+          </a>
+          <a href="{% url 'main:projects' %}" class="nav-link">
+            <i class="fas fa-laptop-code"></i>
+            <span>Projects</span>
+          </a>
+          <a href="{% url 'main:contact' %}" class="nav-link">
+            <i class="fas fa-envelope"></i>
+            <span>Contact</span>
+          </a>
+        </div>
+
+        <div class="nav-toggle" id="nav-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">{% block content %}{% endblock %}</main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-text">
+          <p>&copy; 2025 Gaurav Rajendra Pawar. All rights reserved.</p>
+        </div>
+        <div class="social-links">
+          <a
+            href="https://linkedin.com/in/gaurav-pawar"
+            class="social-link"
+            aria-label="LinkedIn"
+            target="_blank"
+          >
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a
+            href="https://github.com/gaurav-pawar"
+            class="social-link"
+            aria-label="GitHub"
+            target="_blank"
+          >
+            <i class="fab fa-github"></i>
+          </a>
+          <a
+            href="mailto:gauravpawar158@gmail.com"
+            class="social-link"
+            aria-label="Email"
+          >
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a href="tel:+916381689371" class="social-link" aria-label="Phone">
+            <i class="fas fa-phone"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+    <!-- Scripts -->
+    <script src="{% static 'js/modern-portfolio.js' %}"></script>
+    {% block extra_js %}{% endblock %}
+  </body>
+</html>

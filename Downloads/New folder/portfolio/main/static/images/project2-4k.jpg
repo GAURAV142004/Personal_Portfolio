@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#000080;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#191970;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="none"/>
+      <path d="M 0 0 L 40 40" stroke="#ffffff" stroke-width="0.5" opacity="0.1"/>
+      <path d="M 40 0 L 0 40" stroke="#ffffff" stroke-width="0.5" opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#grad2)"/>
+  <rect width="1200" height="800" fill="url(#grid)" opacity="0.7"/>
+  
+  <!-- Glowing elements -->
+  <circle cx="200" cy="300" r="35" fill="#00eaff" opacity="0.6" filter="url(#glow)"/>
+  <circle cx="1000" cy="500" r="45" fill="#7f00ff" opacity="0.5" filter="url(#glow)"/>
+  <circle cx="600" cy="200" r="25" fill="#00eaff" opacity="0.4" filter="url(#glow)"/>
+  
+  <!-- Shopping cart icon (simplified) -->
+  <path d="M750,600 L800,600 L820,550 L740,550 Z" fill="none" stroke="white" stroke-width="3" opacity="0.8"/>
+  <circle cx="760" cy="610" r="7" fill="none" stroke="white" stroke-width="2"/>
+  <circle cx="800" cy="610" r="7" fill="none" stroke="white" stroke-width="2"/>
+  
+  <!-- Title and tech stack -->
+  <text x="600" y="350" font-family="sans-serif" font-size="60" font-weight="bold" text-anchor="middle" fill="white" filter="url(#glow)">E-Commerce Web App</text>
+  <text x="600" y="450" font-family="sans-serif" font-size="30" text-anchor="middle" fill="#CCCCCC">Django | React | Stripe</text>
+</svg>

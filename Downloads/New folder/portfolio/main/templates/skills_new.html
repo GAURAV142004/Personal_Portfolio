@@ -1,0 +1,512 @@
+{% extends 'base_new.html' %} {% load static %} {% block title %}Skills &
+Technologies | Gaurav Pawar{% endblock %} {% block content %}
+<!-- Skills Section -->
+<section class="section skills-hero" id="skills" style="margin-top: 2rem">
+  <div class="container">
+    <h1 class="section-title" data-reveal>Technical Skills</h1>
+    <p class="section-subtitle" data-reveal>
+      Mastery in cutting-edge technologies and frameworks
+    </p>
+
+    <!-- Skill Categories -->
+    <div class="skills-container">
+      <!-- Programming Languages -->
+      <div class="skill-category" data-reveal>
+        <h3 class="category-title">
+          <i class="fas fa-code"></i>
+          Programming Languages
+        </h3>
+        <div class="skills-grid">
+          <div class="skill-card" data-skill="85">
+            <div class="skill-icon">
+              <i
+                class="fab fa-java"
+                style="font-size: 3rem; color: #f89820"
+              ></i>
+            </div>
+            <div class="skill-info">
+              <h4>Core Java</h4>
+            </div>
+          </div>
+
+          <div class="skill-card" data-skill="88">
+            <div class="skill-icon">
+              <i
+                class="fab fa-python"
+                style="font-size: 3rem; color: #3776ab"
+              ></i>
+            </div>
+            <div class="skill-info">
+              <h4>Python</h4>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i
+                class="fas fa-database"
+                style="font-size: 3rem; color: #00758f"
+              ></i>
+            </div>
+            <div class="skill-info">
+              <h4>SQL</h4>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i
+                class="fab fa-js-square"
+                style="font-size: 3rem; color: #f7df1e"
+              ></i>
+            </div>
+            <div class="skill-info">
+              <h4>JavaScript</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core Concepts -->
+      <div class="skill-category" data-reveal>
+        <h3 class="category-title">
+          <i class="fas fa-brain"></i>
+          Core Concepts
+        </h3>
+        <div class="skills-grid">
+          <div class="skill-card" data-skill="90">
+            <div class="skill-icon">
+              <i
+                class="fas fa-project-diagram"
+                style="font-size: 3rem; color: #61dafb"
+              ></i>
+            </div>
+            <div class="skill-info">
+              <h4>Data Structures</h4>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i
+                class="fas fa-cubes"
+                style="font-size: 3rem; color: #ff6b6b"
+              ></i>
+            </div>
+            <div class="skill-info">
+              <h4>OOP</h4>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i
+                class="fas fa-server"
+                style="font-size: 3rem; color: #4ecdc4"
+              ></i>
+            </div>
+            <div class="skill-info">
+              <h4>DBMS</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Web Technologies -->
+      <div class="skill-category" data-reveal>
+        <h3 class="category-title">
+          <i class="fas fa-globe"></i>
+          Web Technologies
+        </h3>
+        <div class="skills-grid">
+          <div class="skill-card" data-skill="85">
+            <div class="skill-icon">
+              <i
+                class="fab fa-html5"
+                style="font-size: 3rem; color: #e34f26"
+              ></i>
+            </div>
+            <div class="skill-info">
+              <h4>HTML</h4>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i
+                class="fab fa-css3-alt"
+                style="font-size: 3rem; color: #1572b6"
+              ></i>
+            </div>
+            <div class="skill-info">
+              <h4>CSS</h4>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i
+                class="fab fa-react"
+                style="font-size: 3rem; color: #61dafb"
+              ></i>
+            </div>
+            <div class="skill-info">
+              <h4>React.js</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Databases -->
+      <div class="skill-category" data-reveal>
+        <h3 class="category-title">
+          <i class="fas fa-database"></i>
+          Databases
+        </h3>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i
+                class="fas fa-database"
+                style="font-size: 3rem; color: #00758f"
+              ></i>
+            </div>
+            <div class="skill-info">
+              <h4>MySQL</h4>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i
+                class="fas fa-leaf"
+                style="font-size: 3rem; color: #47a248"
+              ></i>
+            </div>
+            <div class="skill-info">
+              <h4>MongoDB</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tools & Platforms -->
+      <div class="skill-category" data-reveal>
+        <h3 class="category-title">
+          <i class="fas fa-tools"></i>
+          Tools & Platforms
+        </h3>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i
+                class="fab fa-github"
+                style="font-size: 3rem; color: #171515"
+              ></i>
+            </div>
+            <div class="skill-info">
+              <h4>GitHub</h4>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i
+                class="fas fa-code"
+                style="font-size: 3rem; color: #007acc"
+              ></i>
+            </div>
+            <div class="skill-info">
+              <h4>VS Code</h4>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i
+                class="fas fa-satellite-dish"
+                style="font-size: 3rem; color: #ff6c37"
+              ></i>
+            </div>
+            <div class="skill-info">
+              <h4>Postman</h4>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i
+                class="fas fa-edit"
+                style="font-size: 3rem; color: #000000"
+              ></i>
+            </div>
+            <div class="skill-info">
+              <h4>Cursor</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Skills Page Specific Styles */
+  .skills-hero {
+    padding: 3rem 0;
+  }
+
+  .skills-container {
+    margin: 4rem 0;
+  }
+
+  .skill-category {
+    margin-bottom: 4rem;
+    padding: 2rem;
+    background: rgba(21, 21, 32, 0.6);
+    border-radius: 20px;
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    backdrop-filter: blur(20px);
+  }
+
+  .category-title {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-family: var(--font-primary);
+    font-size: 2rem;
+    color: var(--primary);
+    margin-bottom: 2rem;
+    text-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+  }
+
+  .category-title i {
+    font-size: 2.5rem;
+  }
+
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+  }
+
+  .skill-card {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.5rem;
+    background: rgba(26, 26, 46, 0.8);
+    border-radius: 15px;
+    border: 1px solid rgba(0, 212, 255, 0.1);
+    transition: var(--transition-smooth);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .skill-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: var(--gradient-primary);
+    opacity: 0.05;
+    transition: var(--transition-smooth);
+  }
+
+  .skill-card:hover::before {
+    left: 0;
+  }
+
+  .skill-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    border-color: var(--primary);
+    box-shadow: var(--shadow-hover);
+  }
+
+  .skill-icon {
+    flex-shrink: 0;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: transparent;
+    padding: 10px;
+  }
+
+  .skill-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 50%;
+  }
+
+  .skill-info {
+    flex: 1;
+  }
+
+  .skill-info h4 {
+    color: var(--text-primary);
+    font-family: var(--font-primary);
+    font-size: 1.2rem;
+    margin-bottom: 0;
+  }
+
+  /* Skills Summary */
+  .skills-summary {
+    margin: 4rem 0;
+    padding: 3rem;
+    background: rgba(21, 21, 32, 0.8);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 0, 128, 0.2);
+  }
+
+  .summary-title {
+    text-align: center;
+    font-family: var(--font-primary);
+    font-size: 2.5rem;
+    color: var(--secondary);
+    margin-bottom: 3rem;
+    text-shadow: 0 0 20px rgba(255, 0, 128, 0.5);
+  }
+
+  .expertise-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+  }
+
+  .expertise-card {
+    text-align: center;
+    padding: 2rem 1rem;
+    background: rgba(26, 26, 46, 0.6);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 0, 128, 0.1);
+    transition: var(--transition-smooth);
+  }
+
+  .expertise-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--secondary);
+    box-shadow: 0 20px 40px rgba(255, 0, 128, 0.3);
+  }
+
+  .expertise-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1rem;
+    background: var(--gradient-accent);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: var(--text-primary);
+  }
+
+  .expertise-card h4 {
+    color: var(--secondary);
+    font-family: var(--font-primary);
+    margin-bottom: 1rem;
+  }
+
+  .expertise-card p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+  }
+
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .skills-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .skill-card {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .expertise-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .category-title {
+      flex-direction: column;
+      text-align: center;
+      gap: 0.5rem;
+    }
+  }
+
+  /* Animation for skill cards */
+  @keyframes skillFloat {
+    0%,
+    100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+
+  .skill-card:nth-child(odd) {
+    animation: skillFloat 4s ease-in-out infinite;
+  }
+
+  .skill-card:nth-child(even) {
+    animation: skillFloat 4s ease-in-out infinite reverse;
+  }
+
+  .skill-card:hover {
+    animation-play-state: paused;
+  }
+</style>
+{% endblock %} {% block extra_js %}
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    // Animate skill cards on scroll
+    const skillCards = document.querySelectorAll(".skill-card");
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, index) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => {
+            entry.target.style.opacity = "1";
+            entry.target.style.transform = "translateY(0)";
+          }, index * 100);
+        }
+      });
+    });
+
+    skillCards.forEach((card) => {
+      card.style.opacity = "0";
+      card.style.transform = "translateY(50px)";
+      card.style.transition = "all 0.6s ease-out";
+      observer.observe(card);
+    });
+
+    // 3D hover effect for skill cards
+    skillCards.forEach((card) => {
+      card.addEventListener("mousemove", (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+
+        const rotateX = (y - centerY) / 10;
+        const rotateY = (centerX - x) / 10;
+
+        card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-5px) scale(1.02)`;
+      });
+
+      card.addEventListener("mouseleave", () => {
+        card.style.transform =
+          "perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0px) scale(1)";
+      });
+    });
+  });
+</script>
+{% endblock %}
