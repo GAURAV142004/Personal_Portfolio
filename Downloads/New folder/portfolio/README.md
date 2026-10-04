@@ -1,66 +1,63 @@
-# Interactive Portfolio Website
+# Gaurav Pawar — Personal Portfolio
 
-This project is a modern, interactive portfolio website built with Django featuring:
-- Interactive 3D background elements powered by Three.js
-- Neon glow effects and modern UI design
-- Responsive layout for all devices
-- Professional sections for showcasing skills and projects
+> **Django + Three.js portfolio website**
 
-## Features
-- Modern dark / neon gradient theme with accessible contrast
-- Animated 3D particle canvas (Three.js) with layered glassmorphism cards
-- Responsive mobile-first layout and sticky, translucent navigation bar
-- Scroll‑spy highlighting & smooth in-page navigation
-- Structured sections: About (hero), Skills (chip groups), Experience (timeline), Education, Projects (responsive cards), Contact (form)
-- Reusable design system (cards, buttons, chips, tags) & utility classes
-- Lightweight JS for UX only (no heavy frontend framework required)
-- Printable / downloadable resume asset
+An interactive personal portfolio built to present my software-development journey, experience, projects and technical interests through a responsive web experience.
 
-## Project Structure
-- `static/images/` — Project preview assets (SVG/placeholder backgrounds)
-- `static/assets/resume.pdf` — Downloadable resume placeholder
-- `static/css/style.css` — Core layout, components & theme
-- `static/css/neon.css` — Extra neon glow utilities (optional)
-- `static/js/portfolio3d.js` — Three.js scene bootstrap
-- `static/js/main.js` — Navigation toggle, scroll spy, smooth scroll
-- `templates/base.html` — Master layout (header/footer/scripts)
-- `templates/home.html` — Portfolio content extending base
+## ✨ Highlights
 
-## Setup Instructions
-1. Ensure Python 3.10+ is installed
-2. Clone this repository
-3. Install dependencies: `pip install django`
-4. Run the development server: `python manage.py runserver`
-5. Visit http://127.0.0.1:8000/ in your browser
+- Interactive Three.js visual background
+- Responsive, mobile-first UI
+- Scroll-spy and smooth navigation
+- Structured experience, education, skills and project sections
+- Reusable UI components and utility styles
+- Django-powered application structure
+- Downloadable resume asset
+- Accessibility-conscious semantic HTML
 
-## VS Code Tasks
-This project includes VS Code tasks for common operations:
-- **Django: Run Development Server** - Start the Django development server
-- **Django: Make Migrations** - Create database migrations
-- **Django: Migrate** - Apply migrations to the database
-- **Django: Create Superuser** - Create an admin user
+## 🧱 Architecture
 
-## Customization Guide
-1. Branding: Update the `brand` link text in `base.html`.
-2. Palette: Adjust CSS variables in `:root` inside `static/css/style.css`.
-3. Skills: Modify skill chips in the `skill-groups` section of `home.html`.
-4. Projects: Duplicate a `.project.card` block and update image + tags.
-5. 3D Background: Enhance logic in `portfolio3d.js` (e.g., add models, orbit controls).
-6. Resume: Replace `static/assets/resume.pdf` with your actual CV.
+```text
+Django
+├── templates/       → page structure
+├── static/css/      → design system & styling
+├── static/js/       → interaction & Three.js scene
+├── static/images/   → project/media assets
+└── main/            → application logic
+```
 
-## Accessibility & Performance
-- Uses semantic landmarks (header, main, footer, nav, section) for screen readers.
-- Focus states preserved via native browser plus high-contrast accents.
-- Avoids large blocking assets; images are lightweight SVG placeholders.
-- Smooth scrolling & scroll spy degrade gracefully when JS disabled.
+## 🛠️ Stack
 
-## Roadmap (Optional Enhancements)
-- Add blog / articles section with markdown rendering
-- Integrate a contact form backend (Email service / Django Form)
-- Add light theme toggle (CSS variable switch)
-- Replace placeholder project images with real optimized media
-- Integrate analytics (respecting privacy)
+`Python` · `Django` · `HTML` · `CSS` · `JavaScript` · `Three.js`
 
-## License
-This portfolio scaffold is provided as-is. You may adapt and use it for personal or commercial portfolio purposes. Attribution appreciated but not required.
+## 🚀 Run locally
 
+```bash
+git clone https://github.com/GAURAV142004/Personal_Portfolio.git
+cd Personal_Portfolio/Downloads/New\ folder/portfolio
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python manage.py runserver
+```
+
+On Windows, activate the environment with:
+
+```powershell
+.venv\Scripts\activate
+```
+
+Then open `http://127.0.0.1:8000/`.
+
+## 🔐 Configuration & safety
+
+- Keep secrets in environment variables.
+- Never commit `.env`, local databases or credentials.
+- Replace placeholder resume/media assets before deployment.
+- Review Django `SECRET_KEY`, `DEBUG`, `ALLOWED_HOSTS` and database configuration for production.
+
+## 📌 Portfolio context
+
+This repository is the implementation of my personal portfolio website. My current professional focus is **software engineering, enterprise automation, backend/API development, AI systems and cloud technologies**.
+
+The website itself is intentionally kept separate from the GitHub profile README so each serves a different purpose: the profile communicates **who I am and what I build**, while this repository contains the **portfolio application's implementation**.
